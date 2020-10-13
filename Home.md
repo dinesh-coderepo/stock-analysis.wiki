@@ -1,1 +1,1 @@
-Welcome to the stock-analysis wiki!
+# Welcome to the stock-analysis wiki!
